@@ -12,10 +12,10 @@ public class Main {
         };
 
         System.out.println("GYM weightloss application");
-        System.out.println("--------------------------------------------------------------------------------");
+        System.out.println("-------------------------------------------------------------------------------------");
         System.out.printf("%-8s %-10s %-10s %-10s | %-10s %-10s %-10s %-10s%n",
                 "", "MONTH 1", "MONTH 2", "MONTH 3", "TOTAL", "AVG", "MIN", "MAX");
-        System.out.println("--------------------------------------------------------------------------------");
+        System.out.println("-------------------------------------------------------------------------------------");
 
         for (int i = 0; i < gyms.length; i++) {
             int m1 = weightLoss[i][0];
